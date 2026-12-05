@@ -1,0 +1,13 @@
+# ISO images and temporary build artifacts (not tracked in git)
+*.iso
+*.iso.tmp
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Diagnostic logs and reports
+*.log
+ps4os-gpu-report.txt
